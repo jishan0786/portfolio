@@ -185,6 +185,27 @@
   .role-body li b { font-weight:600; color:var(--gold-hi); }
   @media (max-width:720px){ .role{ grid-template-columns:1fr; gap:16px; padding:24px 18px; } .role-meta .time{ margin-top:8px; } }
 
+
+  /* product case study */
+  .case-study { border:1px solid var(--line); border-radius:20px; overflow:hidden;
+    background:linear-gradient(145deg, rgba(217,183,120,.07), rgba(255,255,255,.018) 42%, rgba(60,63,134,.09)); }
+  .case-top { padding:30px 32px 24px; border-bottom:1px solid var(--line); }
+  .case-kicker { display:inline-flex; align-items:center; gap:8px; color:var(--gold); font-size:.78rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; }
+  .case-top h3 { font-family:"Fraunces",serif; font-size:clamp(1.55rem,3vw,2.1rem); line-height:1.15; margin:13px 0 10px; }
+  .case-top p { color:var(--muted); max-width:76ch; margin:0; }
+  .case-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .case-tag { font-size:.78rem; color:var(--muted); border:1px solid var(--line-2); background:rgba(255,255,255,.025); border-radius:100px; padding:5px 10px; }
+  .case-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:0; }
+  .case-block { padding:24px 30px; border-bottom:1px solid var(--line); }
+  .case-block:nth-child(odd) { border-right:1px solid var(--line); }
+  .case-block h4 { color:var(--gold-hi); font-size:.88rem; margin:0 0 10px; letter-spacing:.02em; }
+  .case-block p, .case-block li { color:var(--muted); font-size:.9rem; line-height:1.65; }
+  .case-block p { margin:0; }
+  .case-block ul { margin:0; padding-left:18px; display:grid; gap:7px; }
+  .case-actions { display:flex; flex-wrap:wrap; gap:10px; padding:22px 30px 26px; }
+  .case-note { color:var(--faint); font-size:.8rem; padding:0 30px 24px; margin:0; }
+  @media(max-width:640px){ .case-grid{grid-template-columns:1fr;} .case-block:nth-child(odd){border-right:none;} .case-top{padding:25px 22px 20px;} .case-block{padding:21px 22px;} .case-actions{padding:20px 22px 22px;} .case-note{padding:0 22px 22px;} }
+
   .skill-grid { display:grid; grid-template-columns:1fr 1fr; gap:34px; }
   .skill-block h3 { font-size:.82rem; letter-spacing:.02em; color:var(--faint); font-weight:600; margin:0 0 15px; }
   .skill-block h3::before { content:"— "; color:var(--gold); }
@@ -230,6 +251,7 @@
     <a href="#top" class="brand">Jishan Qureshi<i>.</i></a>
     <nav class="nav-links" id="navLinks">
       <a href="#apps">Apps</a>
+      <a href="#case-studies">Case studies</a>
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
@@ -335,6 +357,58 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <section id="case-studies" class="divider">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Product case study</h2>
+        <span class="sec-note">Independent assessment · 2026</span>
+      </div>
+      <article class="case-study">
+        <div class="case-top">
+          <span class="case-kicker">AI product strategy · Interactive prototype</span>
+          <h3>SidelineReel: Making AI-generated sports highlights trustworthy</h3>
+          <p>A product assessment focused on a youth sports video platform that automatically identifies players and creates personal highlight reels. I analysed conflicting customer, usage, support and commercial signals, then designed a coach-in-the-loop workflow for uncertain player matches.</p>
+          <div class="case-tags">
+            <span class="case-tag">Product strategy</span>
+            <span class="case-tag">Roadmap prioritisation</span>
+            <span class="case-tag">PRD &amp; acceptance criteria</span>
+            <span class="case-tag">Human-in-the-loop AI</span>
+            <span class="case-tag">Clickable prototype</span>
+          </div>
+        </div>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>The problem</h4>
+            <p>Support reports described clips being assigned to the wrong child when jersey numbers looked alike, such as 1 and 11 or 4 and 14. That undermines the product's core promise: every family receives the right player's moments.</p>
+          </div>
+          <div class="case-block">
+            <h4>My product decision</h4>
+            <p>Prioritise roster-match accuracy and a coach review queue for uncertain clips. Treat livestreaming as a time-boxed commercial feasibility decision, not an unvalidated six-week delivery commitment.</p>
+          </div>
+          <div class="case-block">
+            <h4>What I designed</h4>
+            <ul>
+              <li>Hold ambiguous clips for coach review.</li>
+              <li>Show the clip, detected jersey number and roster candidates.</li>
+              <li>Let the coach confirm, correct or leave a clip unassigned.</li>
+              <li>Keep unresolved clips out of individual reels.</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Evidence &amp; measurement</h4>
+            <p>Challenged the reported 92% share rate because it only covered opened reels, while roughly 30% of generated reels were unopened. Proposed measuring sharing against all generated reels, alongside attribution errors, review time and delivery guardrails.</p>
+          </div>
+        </div>
+        <div class="case-actions">
+          <a class="btn btn-primary" href="https://sideline-reel-roster-review-ajaia.onrender.com" target="_blank" rel="noopener">Explore interactive prototype ↗</a>
+          <a class="btn" href="https://www.loom.com/share/c35fefa0503d4e06995e1e7bd1effe67" target="_blank" rel="noopener">Watch walkthrough ↗</a>
+        </div>
+        <p class="case-note">This was an independent assessment prototype using illustrative sample data. It demonstrates the review workflow and product thinking, not a production AI model, live video pipeline or backend integration. AI tools supported analysis and prototyping; prioritisation, trade-offs and final product decisions were reviewed and owned by me.</p>
+      </article>
     </div>
   </section>
 
